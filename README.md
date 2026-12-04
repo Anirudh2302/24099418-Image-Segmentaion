@@ -1,7 +1,7 @@
 # Semantic Segmentation of People, Cars, Chairs and Clocks
 
 MSc Data Science individual project, University of Hertfordshire  
-**Author:** Karthikeya Anirudh Saraswatula (student ID 24099418)
+**Author:** (student ID 24099418)
 
 This project labels every pixel of an image as **background, person, car, chair or clock**. It compares a zero-shot SegFormer, two CNNs (DeepLabV3+ and U-Net++), fine-tuned SegFormer-B2/B4/B5 models and ensembles on 700 images from ADE20K and COCO.
 
